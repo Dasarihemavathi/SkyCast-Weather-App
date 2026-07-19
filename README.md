@@ -1,63 +1,131 @@
-# SkyCast
+# 🌤️ SkyCast - Weather Forecast Application
 
-SkyCast is a responsive React weather forecast app built with Vite, plain CSS, and the OpenWeatherMap Current Weather and 5-day Forecast APIs.
+SkyCast is a modern and responsive weather forecasting web application built using **React.js**. It provides users with real-time weather information and a 5-day weather forecast for any city using the OpenWeather API. The application offers a clean, user-friendly interface and delivers an engaging experience across desktop and mobile devices.
 
-## Project Setup
+---
+
+## 🚀 Live Demo
+
+🔗 https://your-vercel-link.vercel.app
+
+---
+
+## 📸 Screenshots
+
+> Add screenshots of your application here.
+
+- Home Page
+- Current Weather
+- 5-Day Forecast
+- Mobile Responsive View
+
+---
+
+## ✨ Features
+
+- 🔍 Search weather by city name
+- 🌡️ Real-time temperature updates
+- 📅 5-Day weather forecast
+- 🌥️ Dynamic weather icons
+- 💧 Humidity information
+- 💨 Wind speed details
+- 📱 Fully responsive design
+- ⚡ Fast and interactive user interface
+- 🔄 Loading indicator while fetching data
+- ❌ Error handling for invalid city names
+
+---
+
+## 🛠️ Tech Stack
+
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- OpenWeather API
+- Fetch API
+
+---
+
+## 📂 Project Structure
+
+```
+SkyCast-Weather-App
+│
+├── public
+├── src
+│   ├── assets
+│   ├── components
+│   ├── App.jsx
+│   ├── App.css
+│   └── main.jsx
+│
+├── package.json
+└── README.md
+```
+
+---
+
+## ⚙️ Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/Dasarihemavathi/SkyCast-Weather-App.git
+```
+
+Navigate into the project
+
+```bash
+cd SkyCast-Weather-App
+```
+
+Install dependencies
 
 ```bash
 npm install
+```
+
+Run the application
+
+```bash
 npm run dev
 ```
 
-Create a `.env` file in the project root:
+Build for production
 
 ```bash
-VITE_WEATHER_API_KEY=your_openweathermap_api_key
+npm run build
 ```
 
-## API Endpoints Used
+---
 
-Current weather:
+## 🎯 Learning Outcomes
 
-```text
-https://api.openweathermap.org/data/2.5/weather?q={CITY_NAME}&appid={VITE_WEATHER_API_KEY}&units=metric
-```
+Through this project, I gained practical experience in:
 
-5-day forecast:
+- Building reusable React components
+- Working with REST APIs
+- Managing application state using React Hooks
+- Handling asynchronous API requests
+- Creating responsive user interfaces
+- Improving user experience with loading and error states
 
-```text
-https://api.openweathermap.org/data/2.5/forecast?q={CITY_NAME}&appid={VITE_WEATHER_API_KEY}&units=metric
-```
+---
 
-Weather icons:
+## 👩‍💻 Author
 
-```text
-https://openweathermap.org/img/wn/{ICON_CODE}@2x.png
-```
+**Dasari Hemavathi**
 
-## Folder Structure
+GitHub:
+https://github.com/Dasarihemavathi
 
-```text
-src/
-  App.jsx
-  App.css
-  index.css
-  main.jsx
-  components/
-    ErrorMessage.jsx
-    ForecastList.jsx
-    Loader.jsx
-    SearchBar.jsx
-    SearchHistory.jsx
-    WeatherCard.jsx
-```
+LinkedIn:
+(Add your LinkedIn URL)
 
-## Features
+Email:
+dasari.hemavathi8541@gmail.com
 
-- City search with a controlled React input
-- Current weather card with temperature, condition, icon, humidity, wind speed, feels-like temperature, and city name
-- 5-day forecast rendered with `Array.map()`
-- Last five searched cities stored in React state and shown as clickable chips
-- Loading spinner while API calls are running
-- Error message for missing or invalid city searches
-- Responsive layout for mobile, tablet, and desktop
+---
+
+## ⭐ If you like this project, consider giving it a Star!
