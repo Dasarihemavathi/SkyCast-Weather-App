@@ -8,7 +8,6 @@ SkyCast is a modern and responsive weather forecasting web application built usi
 
 🔗 https://sky-cast-crarhw3wq-dasarihemavathi8541-4076s-projects.vercel.app
 
-
 ---
 
 ## 📸 Screenshots
